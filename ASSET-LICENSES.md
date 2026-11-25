@@ -22,3 +22,12 @@
 4. 若未来商业化：CC BY-NC-SA 美术不能进付费包，需清权/换图/单独书面许可。
 
 本清单不是法律意见；`LICENSE-ART` 是项目声明，律师审查暂缓（用户 2026-11-16 决定）。
+
+## 2026-11-22 汀岚 final art
+
+| 资产 | 当前位置 | 当前声明 | 备注 |
+|---|---|---|---|
+| 汀岚动画（human） | `public/assets/pet/anim/human/` | CC BY-NC-SA 4.0（final art） | 29 tags / 141 帧（含 12-tag 兼容别名）；AI 底稿 + 脚本精修；见 `docs/ART-REBUILD-2026-11-22.md` |
+| 汀岚角色契约（anim） | `public/characters/pet-tinglan-anim/` | CC BY-NC-SA 4.0（角色文本/设定） | character/behavior/regions；bbox 已按 final art 校准 |
+
+> 模型许可未核实（MiniMax-H3-Image，本地）；商用前由 owner 复核。cat/dog/pearl 占位包保留 placeholder-only 声明。

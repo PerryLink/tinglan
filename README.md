@@ -13,7 +13,7 @@
 ## 内容
 
 - `public/characters/`：角色定义/行为/台词（汀岚为 behavior-only，暂无 final 美术/音频）
-- `public/assets/pet/`：程序化占位包
+- `public/assets/pet/`：程序化占位包（cat/dog/pearl）；**汀岚 final art 已加入 `public/assets/pet/anim/human/`**
 - `src/pet/character/`、`src/pet/render/`、`src/pet/scene/`：FCI 接口/运行时/渲染插件的公开子集
 - `content/schema/`、`scripts/validate-character.mjs`：角色包校验
 - `docs/legal/`、`docs/modding/`、角色/UI/Advisers 设计文档
@@ -28,4 +28,4 @@ npm run validate:character
 ## 声明
 
 见 `DECLARATIONS.md`、`docs/legal/`、`docs/modding/`。反馈/安全：novelnexusai@outlook.com。
-不提供 final art/audio；不承诺可执行 app；不得用本仓素材暗示官方合作/背书。
+提供汀岚（Tinglan）final pixel art（2026-11-22，见 `docs/ART-REBUILD-2026-11-22.md`）；cat/dog/pearl 仍为程序化占位包；**不提供音频**；不承诺可执行 app；不得用本仓素材暗示官方合作/背书。

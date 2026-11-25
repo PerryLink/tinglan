@@ -1,0 +1,99 @@
+{
+  "spec": "famling.character",
+  "apiVersion": "0.1",
+  "id": "famling.tinglan-anim",
+  "version": "0.1.0",
+  "type": "humanoid",
+  "species": "humanoid",
+  "traits": [
+    "biped",
+    "speech",
+    "work-companion"
+  ],
+  "canvas": [
+    96,
+    96
+  ],
+  "anchor": {
+    "x": 48,
+    "y": 96,
+    "mode": "foot-center"
+  },
+  "footBox": [
+    -36,
+    -18,
+    72,
+    18
+  ],
+  "bbox": [
+    15,
+    4,
+    66,
+    86
+  ],
+  "display": {
+    "scale": 2,
+    "pixelated": true
+  },
+  "palette": "human-anim-placeholder@0.2-tinglan",
+  "packBase": "/assets/pet/anim/human/",
+  "behaviorFile": "behavior.json",
+  "license": "CC BY-NC-SA 4.0; final pixel art (2026-11-22 art rebuild); AI-assisted (local ComfyUI MiniMax-H3-Image + script refinement); see docs/ART-REBUILD-2026-11-22.md",
+  "meta": {
+    "authors": [
+      "Famling"
+    ],
+    "note": "Final art rebuild 2026-11-22: human frames / new clip set; 96x96, palette-locked, validator-checked. Provenance and verification: docs/ART-REBUILD-2026-11-22.md. UI 97-file update ships in the famling art-delivery release (public/assets/ui manifest regeneration pending).",
+    "artStatus": "final",
+    "artPack": "famling.tinglan-anim@2026-11-22",
+    "bboxNote": "bbox recalibrated to actual union of 2026-11-22 final art frames"
+  },
+  "ai": {
+    "status": "final",
+    "tool": "MiniMax-H3-Image (local ComfyUI) + Pillow scripts"
+  },
+  "capabilities": {
+    "sockets": [
+      "head",
+      "hand",
+      "floor"
+    ],
+    "roles": [
+      "assistant",
+      "companion"
+    ],
+    "behaviors": [
+      "social",
+      "aware"
+    ]
+  },
+  "fallback": {
+    "talk": [
+      "idle"
+    ],
+    "remind": [
+      "idle"
+    ],
+    "pat": [
+      "pat_head",
+      "idle"
+    ],
+    "play": [
+      "stand_wag",
+      "idle"
+    ],
+    "drag": [
+      "idle"
+    ],
+    "land": [
+      "idle"
+    ],
+    "sleep": [
+      "idle"
+    ],
+    "feed": [
+      "stand_wag",
+      "idle"
+    ]
+  }
+}
