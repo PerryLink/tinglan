@@ -6,10 +6,10 @@
 
 | 资产 | 当前位置 | 当前声明 | 备注 |
 |---|---|---|---|
-| 汀岚角色定义/行为/台词 | `public/characters/tinglan/*` | CC BY-NC-SA 4.0（角色文本/设定） | 尚无 final 美术/音频；**部分美术 CC0（Pixiv 131049875，待逐文件映射）** |
+| 汀岚角色定义/行为/台词 | `public/characters/tinglan/*` | CC BY-NC-SA 4.0（角色文本/设定） | 本包无 final 美术/音频；final art 见下方 2026-11-22 表；**部分美术 CC0（Pixiv 131049875，待逐文件映射）** |
 | 猫/狗/珍珠占位包 | `public/assets/pet/*-placeholder/` | placeholder-only；桌宠包内按 CC BY-NC-SA 4.0 分发 | 程序化占位，不是 final art |
 | 其他 `public/characters/*` | `public/characters/` | 各 `character.json.license` / README | 以文件声明为准 |
-| 18 个 TTS WAV | `public/assets/voice/pet/` | **未确认；不随生产包分发** | 见 `docs/legal/TTS-TERMS.md` |
+| 18 个 TTS WAV | 本公开子集**不存在**（私有主仓 `public/assets/voice/pet/`） | **未确认；不随生产包分发** | 见 `docs/legal/TTS-TERMS.md` |
 | 第三方参考图/同人 | `art/_placeholder/refs/` | **禁止发布** | gitignored |
 | 代码 | `src/**` | PolyForm Noncommercial 1.0.0 | 非 OSI 开源；商业需书面许可 |
 | 游戏基座 | 私有仓/私有目录 | 不随桌宠公开仓发布 | 保持私有 |

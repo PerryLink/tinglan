@@ -58,7 +58,7 @@ export class CharacterRegistry {
 
 function joinUrl(base: string, file: string): string {
   const b = base.endsWith('/') ? base : `${base}/`
-  return new URL(file, new URL(b, 'file:///')).toString().replace(/^fil<private-path> '')
+  return new URL(file, new URL(b, 'file:///')).toString().replace(/^file:\/\//, '')
 }
 
 /**
@@ -70,7 +70,7 @@ export async function loadCharacter(
   fetcher: typeof fetch = fetch,
 ): Promise<LoadedCharacter> {
   const base = characterDir.endsWith('/') ? characterDir : `${characterDir}/`
-  const charUrl = new URL('character.json', new URL(base, 'file:///')).toString().replace(/^fil<private-path> '')
+  const charUrl = new URL('character.json', new URL(base, 'file:///')).toString().replace(/^file:\/\//, '')
   const res = await fetcher(charUrl)
   if (!res.ok) throw new CharacterInterfaceError(`failed to fetch ${charUrl}: HTTP ${res.status}`)
   const document = validateCharacterDocument(await res.json())
@@ -79,7 +79,7 @@ export async function loadCharacter(
   if (document.behavior) {
     behavior = document.behavior
   } else if (document.behaviorFile) {
-    const behaviorUrl = new URL(document.behaviorFile, new URL(charUrl, 'file:///')).toString().replace(/^fil<private-path> '')
+    const behaviorUrl = new URL(document.behaviorFile, new URL(charUrl, 'file:///')).toString().replace(/^file:\/\//, '')
     const bres = await fetcher(behaviorUrl)
     if (!bres.ok) throw new CharacterInterfaceError(`failed to fetch ${behaviorUrl}: HTTP ${bres.status}`)
     behavior = validateBehaviorProfile(await bres.json())
@@ -88,7 +88,7 @@ export async function loadCharacter(
   }
 
   const resolvedPack = document.packBase
-    ? new URL(document.packBase, new URL(base, 'file:///')).toString().replace(/^fil<private-path> '')
+    ? new URL(document.packBase, new URL(base, 'file:///')).toString().replace(/^file:\/\//, '')
     : undefined
   return { document, behavior, ...(resolvedPack ? { packBase: resolvedPack } : {}) }
 }
@@ -137,7 +137,7 @@ export async function loadCharacterV03(
   fetcher: typeof fetch = fetch,
 ): Promise<LoadedCharacterV03> {
   const base = characterDir.endsWith('/') ? characterDir : `${characterDir}/`
-  const charUrl = new URL('character.json', new URL(base, 'file:///')).toString().replace(/^fil<private-path> '')
+  const charUrl = new URL('character.json', new URL(base, 'file:///')).toString().replace(/^file:\/\//, '')
   const res = await fetcher(charUrl)
   if (!res.ok) throw new CharacterInterfaceError(`failed to fetch ${charUrl}: HTTP ${res.status}`)
   const rawDoc = (await res.json()) as unknown
@@ -147,7 +147,7 @@ export async function loadCharacterV03(
     : await (async () => {
         const file = (rawDoc as { behaviorFile?: string }).behaviorFile
         if (!file) throw new CharacterInterfaceError('character has no behavior/behaviorFile')
-        const url = new URL(file, new URL(charUrl, 'file:///')).toString().replace(/^fil<private-path> '')
+        const url = new URL(file, new URL(charUrl, 'file:///')).toString().replace(/^file:\/\//, '')
         const bres = await fetcher(url)
         if (!bres.ok) throw new CharacterInterfaceError(`failed to fetch ${url}: HTTP ${bres.status}`)
         return validateBehaviorProfileV03(await bres.json())
@@ -157,13 +157,13 @@ export async function loadCharacterV03(
   let voiceLines: VoiceLineLibrary | undefined
   const linesFile = document.voice?.lines
   if (linesFile) {
-    const url = new URL(linesFile, new URL(charUrl, 'file:///')).toString().replace(/^fil<private-path> '')
+    const url = new URL(linesFile, new URL(charUrl, 'file:///')).toString().replace(/^file:\/\//, '')
     const lres = await fetcher(url)
     if (!lres.ok) throw new CharacterInterfaceError(`failed to fetch ${url}: HTTP ${lres.status}`)
     voiceLines = validateVoiceLineLibrary(await lres.json())
   }
   const resolvedPack = document.packBase
-    ? new URL(document.packBase, new URL(base, 'file:///')).toString().replace(/^fil<private-path> '')
+    ? new URL(document.packBase, new URL(base, 'file:///')).toString().replace(/^file:\/\//, '')
     : undefined
   return { document, behavior, ...(voiceLines ? { voiceLines } : {}), ...(resolvedPack ? { packBase: resolvedPack } : {}) }
 }

@@ -4,6 +4,8 @@ Status: **DRAFT — 用户已要求拟制；律师审查暂缓（用户 2026-11-
 
 ## 1. 适用范围
 
+> 范围说明：本公开子集（tinglan）不包含任何 WAV/音频文件；下文提到的 `public/assets/voice/pet/*.wav` 属私有的完整项目。
+
 本条款覆盖 Famling/汀岚（及后续角色）项目内由 DeepSeek TTS（`stella` / `tide` 音色）生成的语音文件、缓存、字幕文本与相关元数据，包括：
 
 - `public/assets/voice/pet/*.wav`（18 个内部占位 WAV，再分发条款未确认）；

@@ -504,7 +504,7 @@ function resolvePackLocation(rawPackBase, characterDir) {
     return { kind: 'error', message: 'packBase must be a non-empty string' }
   }
   if (/^https?:\/\//i.test(rawPackBase)) return { kind: 'remote', raw: rawPackBase }
-  if (/^fil<private-path>)) {
+  if (/^file:\/\//i.test(rawPackBase)) {
     try {
       return { kind: 'local', path: fileURLToPath(rawPackBase), raw: rawPackBase }
     } catch (error) {

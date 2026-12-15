@@ -35,7 +35,8 @@ license unless a file says otherwise.
   by `LICENSE-ART` (CC BY-NC-SA 4.0, per the owner's 2026-11-16 decision).
   Noncommercial sharing/adaptation is allowed under that licence; **commercial
   use requires a separate written licence**. Legal review is deferred.
-- The 18 DeepSeek TTS WAVs under `assets/voice/pet/` have **unconfirmed
-  redistribution terms** and are excluded from release builds by default (see
-  `vite.config.ts`); do not redistribute them without confirmation.
+- This public subset contains **no audio assets**. The 18 DeepSeek TTS WAVs
+  described in the private project docs (`docs/legal/TTS-TERMS.md`) have
+  **unconfirmed redistribution terms** and are not part of this repository; do
+  not redistribute them without confirmation.
 - Third-party assets remain under their own licences (see `THIRD-PARTY.md`).

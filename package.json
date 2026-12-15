@@ -12,6 +12,6 @@
     "tsx": "^4.20.0"
   },
   "scripts": {
-    "validate:character": "node --import tsx scripts/validate-character.mjs public/characters/tinglan --strict"
+    "validate:character": "node --import tsx scripts/validate-character.mjs public/characters/tinglan public/characters/pet-tinglan-anim public/characters/humanoid-default public/characters/pet-cat public/characters/pet-default public/characters/pet-dog --strict"
   }
 }

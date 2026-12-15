@@ -12,7 +12,7 @@
 
 ## 内容
 
-- `public/characters/`：角色定义/行为/台词（汀岚为 behavior-only，暂无 final 美术/音频）
+- `public/characters/`：角色定义/行为/台词（汀岚 behavior-only `tinglan` + 2026-11-22 final-art 契约 `pet-tinglan-anim`；无音频）
 - `public/assets/pet/`：程序化占位包（cat/dog/pearl）；**汀岚 final art 已加入 `public/assets/pet/anim/human/`**
 - `src/pet/character/`、`src/pet/render/`、`src/pet/scene/`：FCI 接口/运行时/渲染插件的公开子集
 - `content/schema/`、`scripts/validate-character.mjs`：角色包校验
@@ -24,6 +24,8 @@
 npm install
 npm run validate:character
 ```
+
+`validate:character` 用 `--strict` 校验 `public/characters/` 下全部 6 个角色包，包括已交付的 final-art 包 `pet-tinglan-anim`。
 
 ## 声明
 
